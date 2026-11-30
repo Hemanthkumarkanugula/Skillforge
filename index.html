@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge | Developer Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>⚡ SkillForge</h2>
+    <p>DEVELOPER WORKSPACE</p>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#skills">My Skills</a>
+        <a href="#roadmap">Learning Roadmap</a>
+        <a href="#projects">Projects</a>
+    </nav>
+</aside>
+
+<main id="dashboard">
+    <header>
+        <span class="tag">DEVELOPER EDITION</span>
+        <h1>Build Skills. Forge Your Future.</h1>
+        <p>Your personal workspace for mastering Cloud and DevOps.</p>
+    </header>
+
+    <section class="stats">
+        <div class="card">
+            <p>Technical Skills</p>
+            <h2>8</h2>
+        </div>
+        <div class="card">
+            <p>Learning Progress</p>
+            <h2 id="overall-progress">0%</h2>
+        </div>
+        <div class="card">
+            <p>Portfolio Projects</p>
+            <h2>2</h2>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <p>Update your progress as you learn.</p>
+        <div id="skill-list" class="skill-grid"></div>
+    </section>
+
+    <section id="roadmap">
+        <h2>DevOps Learning Roadmap</h2>
+        <div class="card">
+            Linux → AWS → Git → Bash → Docker →
+            Jenkins → Terraform → Kubernetes
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Portfolio Projects</h2>
+        <div class="skill-grid">
+            <div class="card">
+                <span class="tag">CLOUD PROJECT</span>
+                <h3>PhonePe Demo</h3>
+                <p>Git, GitHub, AWS EC2 and Apache deployment.</p>
+            </div>
+            <div class="card">
+                <span class="tag">IN DEVELOPMENT</span>
+                <h3>SkillForge</h3>
+                <p>Automated cloud deployment and DevOps implementation.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        SkillForge | Cloud & DevOps Portfolio Project
+    </footer>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
